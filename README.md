@@ -1,0 +1,1 @@
+Decompresses gzipped log snapshots, validates required environment keys with zero external dependencies, and writes a sorted CSV report.
